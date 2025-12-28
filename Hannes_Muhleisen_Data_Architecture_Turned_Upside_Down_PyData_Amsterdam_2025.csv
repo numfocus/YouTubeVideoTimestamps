@@ -1,0 +1,11 @@
+timestamp,title
+0:00,Introduction
+3:22,What is DuckDB?
+6:16,Critique of Traditional Data Architecture
+10:48,The Thin Straw Problem and Strategic Incompetence
+13:36,Challenging the Need for Immediate Distributed Scale-out
+16:25,DuckDB Beyond-Memory Capabilities Demo
+27:34,Introducing DuckLake
+29:43,The Inverted Data Architecture (2025 Vision)
+36:07,Real-World Examples of DuckDB's Use
+
