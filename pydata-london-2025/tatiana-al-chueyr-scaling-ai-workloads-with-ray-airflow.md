@@ -1,4 +1,4 @@
-# Tatiana Al Chueyr – Scaling AI workloads with Ray & Airflow  
+# Tatiana Al Chueyr – Scaling AI workloads with Ray & Airflow
 PyData London 2025
 
 **Video:** https://www.youtube.com/watch?v=mgHjYgiWOzA  
